@@ -21,6 +21,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Kiwi+Maru:wght@400;500&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="base.css">
 <link rel="stylesheet" href="theme.css">
+<!-- Instagram連携セクションの土台 -->
+<link rel="stylesheet" href="instagram.css">
 </head>
 <body>
 
@@ -138,6 +140,32 @@
         </article>
       </div>
       <p class="price-caption">※ 商品・価格はサンプルの一例です。実際のラインナップ・価格は本番制作時に掲載します。</p>
+    </div>
+  </section>
+
+  <!-- INSTAGRAM（実際の投稿を埋め込み）
+       ① 導線ボタンはナビ・ヒーロー・末尾CTAに既設。ここは② 実投稿の埋め込み。
+       投稿URLは店から受領（?img_index= 等のパラメータは外した正規URL）。
+       embed.js は instagram.js が画面に近づいてから遅延読み込みする。
+       ③【オプション：最新投稿の自動表示】受注店が希望すれば、無料ウィジェット
+          （SnapWidget 等）を .ig-embeds の代わりに設置して自動更新化できる。詳細は
+          Obsidian: Knowledge/instagram-lp-integration.md 参照。 -->
+  <section class="section" id="instagram" aria-labelledby="ig-title">
+    <div class="container">
+      <div class="sec-head center reveal">
+        <span class="en">Instagram</span>
+        <h2 id="ig-title">＠poche_since1947</h2>
+        <p>その日の焼き上がりや新作パンは、Instagramで毎日ご案内しています。</p>
+      </div>
+      <div class="ig-embeds reveal">
+        <blockquote class="instagram-media" data-instgrm-captioned
+          data-instgrm-permalink="https://www.instagram.com/p/DWe8Jtmk09y/" data-instgrm-version="14"></blockquote>
+        <blockquote class="instagram-media" data-instgrm-captioned
+          data-instgrm-permalink="https://www.instagram.com/p/DWDwxrgkncQ/" data-instgrm-version="14"></blockquote>
+      </div>
+      <div class="ig-actions" style="justify-content:center">
+        <a class="btn" href="https://www.instagram.com/poche_since1947/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#ig"/></svg>Instagramを見る</a>
+      </div>
     </div>
   </section>
 
@@ -315,5 +343,6 @@
 </footer>
 
 <script src="app.js"></script>
+<script src="instagram.js" defer></script>
 </body>
 </html>
